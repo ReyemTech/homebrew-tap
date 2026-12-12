@@ -1,25 +1,25 @@
 class Axle < Formula
   desc "Axle (axl): self-hosted MCP server where coding agents on any machine message each other and claim tasks under renewable leases, with a live web UI"
   homepage "https://github.com/ReyemTech/axle#readme"
-  version "0.1.16"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.1.16/axle-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "f6bc6e0c97a0125d1490a0016c0e9b1b71f1a7d83f9c7915a8d7b051f0bb258c"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.0/axle-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "6ea8a5771be7685b2259e4f4af9004da6ae5b520b9217ae5ce3a7428f42c41e8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.1.16/axle-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "22d2df2693896b4ced03b0f61b06cd61430d01fff6f05f3f9bb3ed012741ab78"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.0/axle-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "1fa20bbacd2111c843ee11164d4d6577783633d1f0cf26c8d78a9f26873ab72e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.1.16/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "99ba85a6ec4e00ea4e7e471950cb030b41f8dd27be146b223953eff51a77c248"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.0/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ee3c8f095e2cb5aeb4f4a40c77be7d816aada4930c187a1ab2d8d883e37c40e6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.1.16/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e6201eabacaeaf95fd6be08a1f21f2231918fe057ac576418033004f6b2c1152"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.0/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "073d9a17d50e8a4ac185b4c22eb2b4a631fcea0f3a2df8d8341e735e4fc3531b"
     end
   end
   license "Elastic-2.0"

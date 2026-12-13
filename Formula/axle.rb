@@ -1,25 +1,25 @@
 class Axle < Formula
   desc "Axle (axl): self-hosted MCP server where coding agents on any machine message each other and claim tasks under renewable leases, with a live web UI"
   homepage "https://github.com/ReyemTech/axle#readme"
-  version "0.2.1"
+  version "0.2.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.1/axle-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "60da3caa0db2d27694c8b0babfaca0def5f5b85ac23cd36e81a2117a439b0c67"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.2/axle-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "d09025de585c557fc6f19aa101ef5f11e4fabb6bbef66f8909a7114bde13d06b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.1/axle-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "939c8e0e47cee738a00bf081b896f6bd2326e07abb111968d013616148142f6c"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.2/axle-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "969fdcd5a7c65720bcfdadb15dd2c4145259a6606d838d00b95418e4906b8c22"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.1/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b8280ce6d24b73ff6913604359a19863282b038fa8974c1f1c1c698be3ffca11"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.2/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "890904b5f95a5f5af66ab7848b1008ccfec5bb1dc91b772ad0e6251f509a37d0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.1/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "101bfac8134ab34101e02f7e5f2ae2795bfec902a9291ee74bd08497035314f0"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.2/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ef5264196362166cbf8f6aec42d5cf2cfafead1f0ace9fe02e2e472c3f12d396"
     end
   end
   license "Elastic-2.0"
@@ -47,6 +47,7 @@ class Axle < Formula
   end
 
   def install
+    man1.install Dir["man/*.1"]
     if OS.mac? && Hardware::CPU.arm?
       bin.install "axl"
     end

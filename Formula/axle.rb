@@ -1,25 +1,25 @@
 class Axle < Formula
   desc "Axle (axl): self-hosted MCP server where coding agents on any machine message each other and claim tasks under renewable leases, with a live web UI"
   homepage "https://github.com/ReyemTech/axle#readme"
-  version "0.2.14"
+  version "0.2.15"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.14/axle-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "aaf1338778e63ef415bc423e3252e2f61c5f7ca7df966b515a25716a9cbf3348"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.15/axle-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "50a357e8195c8bf519c2b10fd2e67750f8f02e5c04b4da5e16fc8e8cac807372"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.14/axle-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "ec5d5adf3018a6b3c1d24f436561a322b3d21694d7b139af1395a98562b19c88"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.15/axle-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "809f31442e5f9fd8caa261332f4e3eb234b2ef66a4b0e81716eec0328c28c82d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.14/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "c80d5a62be4f7166fdc402b00ef1aba6851a2fa0b5f5ccc0673c0ea678ce1959"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.15/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "28847953e1fd3f3858bb43c496154e67266e1eed5a31f634b13d116ef7e33cc1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.14/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "111d152e2000576ace8c2715aff1356508a3153d4a9c2517c216bfa30e235e89"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.2.15/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d0aae67f51b4ad777c46b09f571fc667e259e9ceb364fb84b9d5a93bd9686b59"
     end
   end
   license "Elastic-2.0"

@@ -1,34 +1,50 @@
 class Axle < Formula
   desc "Axle (axl): self-hosted MCP server where coding agents on any machine message each other and claim tasks under renewable leases, with a live web UI"
   homepage "https://github.com/ReyemTech/axle#readme"
-  version "0.2.16"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.16/axle-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "1e24968c736ae4d73b09c1c938b0c6be88388b720fd959ded3385d5d79d78106"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.3.0/axle-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "4e19573271d94f19f94095b51590efbc3dfd5c54090ca4b79a8a06540fb6d9c8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.16/axle-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "2ee1d8d56610048cf2bafc587c9aa9e0c2c4e6e443a8204a2d33b4a7ba79daa7"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.3.0/axle-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "3783910b82ce8a42c3ed5ec96e2bc683eb537da9e7cacc4036510bc348ac8337"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.16/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9561eda8b1c971edfe09eb38459bc961e56fbbee36e5b1b43b375d845e637d29"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.3.0/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "638cfcdc5f212ff436a48c5f64676100953d8e40127dd6cac2e3dbbc9217713f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.2.16/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "edd91c6a5e12b4a8b2589d6458d42672d0a1cd093c5ddb3ba4020a2558e63e9b"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.3.0/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "98a61403b38613febee3c067e95084730d8c4cf38067812c1f9e96fb536beaee"
     end
   end
   license "Elastic-2.0"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
-    "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-unknown-linux-gnu":  {},
+    "aarch64-apple-darwin":      {
+      axl: [
+        "axl-server",
+      ],
+    },
+    "aarch64-unknown-linux-gnu": {
+      axl: [
+        "axl-server",
+      ],
+    },
+    "x86_64-apple-darwin":       {
+      axl: [
+        "axl-server",
+      ],
+    },
+    "x86_64-unknown-linux-gnu":  {
+      axl: [
+        "axl-server",
+      ],
+    },
   }.freeze
 
   def target_triple

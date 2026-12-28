@@ -1,25 +1,25 @@
 class Axle < Formula
   desc "Axle (axl): self-hosted MCP server where coding agents on any machine message each other and claim tasks under renewable leases, with a live web UI"
   homepage "https://github.com/ReyemTech/axle#readme"
-  version "0.3.8"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.3.8/axle-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "78f3217a3c19abd0643da990a51d65507911e55aa40cd5369dedb1c94e26a098"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.4.0/axle-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "f7c5e94cadcd3a35db5a13344fa4ffd5ee08601e31bab21936b0ab911d2c3476"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.3.8/axle-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "e168d8d37273293f32be94e5f33ea57ab0e1d10fc46cc5c21b734fd60f8d6b83"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.4.0/axle-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "5515d4f746e5fa56f55bc6372e06ab02cd8fc5af8f62abbc07031e2d606c7032"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.3.8/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0f45cbf5070225cd7c1ce526e58401c839258f41c847f02bd955b4157dfc0c97"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.4.0/axle-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "92de60a5bb3effe897dc78fed36e99e9174918eb65eea92f43563296fe25ba80"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ReyemTech/axle/releases/download/v0.3.8/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bbe276eb33aca0d442a3a07457527417722247860a016d9f43a3bc5a6c1e658f"
+      url "https://github.com/ReyemTech/axle/releases/download/v0.4.0/axle-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fb0a9d766fb4152fcec3efa10aa2b50cf055447643d90010f19025398eb74d0e"
     end
   end
   license "Elastic-2.0"
